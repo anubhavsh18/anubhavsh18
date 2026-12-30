@@ -155,7 +155,7 @@ anubhav = {
 
 | 🏢 Company | 💼 Role | 📅 Duration |
 |:---:|:---:|:---:|
-| **Capgemini** | Analyst – Strategic Research & Insights | May 2022 – Present |
+| **Capgemini** | Sr. Analyst – Strategic Research & Insights | May 2022 – Present |
 | **HCL Technologies** | Customer Service Representative | Sep 2019 – Apr 2022 |
 
 </div>
