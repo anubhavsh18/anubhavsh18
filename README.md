@@ -124,12 +124,12 @@ anubhav = {
 </td>
 <td width="50%">
 
-### 🗽 NYC Airbnb Market Analysis
-> Analyzed thousands of NYC Airbnb listings using Python to uncover pricing drivers, availability patterns & host behavior through visual storytelling.
+### 📉 Mutual Fund Risk Monitor
+> Python and MySQL pipeline tracking **120 Indian mutual funds**, with Red/Amber risk alerts against category benchmarks. Built a 3-page Power BI dashboard with AI-written fund notes checked against the source numbers.
 
-**Stack:** `Python` `Pandas` `Matplotlib` `Seaborn`
+**Stack:** `Python` `MySQL` `Power BI` `DAX` `Gemini API`
 
-[![Repo](https://img.shields.io/badge/View%20Project-1F4E79?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anubhavsh18)
+[![Repo](https://img.shields.io/badge/View%20Project-1F4E79?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anubhavsh18/mf-risk-monitor)
 
 </td>
 </tr>
