@@ -26,7 +26,7 @@
 ```python
 anubhav = {
     "role"        : "Data Analyst & BI Developer",
-    "experience"  : "4+ Years",
+    "experience"  : "7+ Years (4.5+ in data)",
     "location"    : "Noida, India",
     "current"     : "Capgemini → Morning Consult (Fortune 500 Clients)",
     "skills"      : ["SQL", "Power BI", "Python", "Advanced Excel", "ETL"],
